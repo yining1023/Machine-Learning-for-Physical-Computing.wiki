@@ -12,5 +12,6 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 
--Oliver-Rose, High-Five Bot https://wp.nyu.edu/itportfolio_oliver_rose/2020/04/04/ml4pcomp-hwk2/, a machine learning model that recognizes when you're ready for a high five
--Aditya, [https://sigri.me/blog/controlling-an-led-with-a-teachable-machine-model](Hand recognition)
+- Oliver-Rose, High-Five Bot https://wp.nyu.edu/itportfolio_oliver_rose/2020/04/04/ml4pcomp-hwk2/, a machine learning model that recognizes when you're ready for a high five
+
+- Aditya, [Hand recognition](https://sigri.me/blog/controlling-an-led-with-a-teachable-machine-model)
