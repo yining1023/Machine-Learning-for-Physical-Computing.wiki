@@ -17,4 +17,4 @@
 - Shannel, [Stop and Go: Machine Learning](https://www.shanneldoshi.com/blog/2020/4/6/stop-and-go-teachable-machine-model), [Water dispenser for dogs](https://www.shanneldoshi.com/blog/2020/4/7/water-dispenser-for-dogs-machine-learning)
 - Jason Tse, [Whack-no-Mole](https://jason1996429.wordpress.com/2020/04/05/machine-learning-for-pcomp-wk-2-whack-no-mole/), “Whack-no-Mole” is a physical computing project parodying a classic arcade game “Whac A Mole”, powered by an easy to use machine learning tool Teachable Machine, p5.js, and Arduino.
 - KJ Ha, [Assignment 1](https://www.kyungjooha.com/post/ml4pcomp-assignment-1), ML4PCOMP assignment 1
-- Lu Lyu, [Assignment 1](https://jiaolyuluwebsite.netlify.com/course/ml/post.1/), a simple finger toy
+- Lu Lyu, [Assignment 1](https://jiaolyuluwebsite.netlify.com/course/ml/post.1/), a simple finger toy speak in different voices
