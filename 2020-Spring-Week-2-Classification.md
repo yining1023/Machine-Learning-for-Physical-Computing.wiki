@@ -19,3 +19,4 @@
 - KJ Ha, [Assignment 1](https://www.kyungjooha.com/post/ml4pcomp-assignment-1), ML4PCOMP assignment 1
 - Lu Lyu, [Assignment 1](https://jiaolyuluwebsite.netlify.com/course/ml/post.1/), a simple finger toy speak in different voices
 - Stacy Yuan, [Assignment 1](https://medium.com/stacys-itp-blog/assignment1-23e0dac4a248), a machine learning model that recognizes whenever I wear the glasses or not.
+- Yen Chen, [twinkle twinkle little star](https://web.hosting.nyu.edu/machine-learning-for-physical-computing/twinkle-twinkle-little-star/), a model to recognize 0-5 hand gestures.
