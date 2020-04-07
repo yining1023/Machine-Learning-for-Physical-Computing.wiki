@@ -18,3 +18,4 @@
 - Jason Tse, [Whack-no-Mole](https://jason1996429.wordpress.com/2020/04/05/machine-learning-for-pcomp-wk-2-whack-no-mole/), “Whack-no-Mole” is a physical computing project parodying a classic arcade game “Whac A Mole”, powered by an easy to use machine learning tool Teachable Machine, p5.js, and Arduino.
 - KJ Ha, [Assignment 1](https://www.kyungjooha.com/post/ml4pcomp-assignment-1), ML4PCOMP assignment 1
 - Lu Lyu, [Assignment 1](https://jiaolyuluwebsite.netlify.com/course/ml/post.1/), a simple finger toy speak in different voices
+- Stacy Yuan, [Assignment 1](https://medium.com/stacys-itp-blog/assignment1-23e0dac4a248)
