@@ -1,6 +1,6 @@
 # Homework:
 1. Choose one of the workshops below, after getting the results from the model, add some code to add one output to the project: light up LEDs, or change web page background.
-    * Magic Wand, [Demo video](https://youtu.be/E42RYOEqfyA), [Guide](../Examples/magic_wand)
+    * Magic Wand, [Demo video](https://youtu.be/E42RYOEqfyA), [Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/magic_wand)
     * Hand pose tracking, [p5 code editor code](https://editor.p5js.org/yining/sketches/2dXLFrpl-), [demo](https://www.loom.com/share/d1161bc584954122ab9757974fd02309)
 2. Document the process of the above exercise with images and a short video.
 
