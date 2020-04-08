@@ -21,4 +21,4 @@
 - Stacy Yuan, [Assignment 1](https://medium.com/stacys-itp-blog/assignment1-23e0dac4a248), a machine learning model that recognizes whenever I wear the glasses or not.
 - Yen Chen, [twinkle twinkle little star](https://web.hosting.nyu.edu/machine-learning-for-physical-computing/twinkle-twinkle-little-star/), a model to recognize 0-5 hand gestures.
 - Siyuan Zan, [Assignment 1](https://www.siyuanzan.com/assignment1), When a person sneezes, a mask appears in the sketch to cover the face. 
-- Russell Ladson [Week 2 - Pose Classifier] - http://www.russellladson.com/machine-learning-for-physical-computing/machine-learning-for-physical-computing-week-2-pose-classifier
+- Russell Ladson [Week 2 - Pose Classifier](http://www.russellladson.com/machine-learning-for-physical-computing/machine-learning-for-physical-computing-week-2-pose-classifier)
