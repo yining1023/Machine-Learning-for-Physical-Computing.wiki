@@ -12,3 +12,4 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Jason Tse, [Object Detection on Raspberry Pi](https://jason1996429.wordpress.com/2020/04/11/machine-learning-for-pcomp-wk-3-run-a-model-on-raspberry-pi/), Detecting object with TensorFlow Lite on a Raspberry Pi 3B+ w/ PiCamera
+- Jasper, [Sine Wave](https://jasperwang.org/ml-for-pcomp/week_2/).
