@@ -1,0 +1,18 @@
+# Homework:
+1. Choose one of the workshops below
+  - Training your own gesture classifier, [Guide](../Examples/GestureToEmoji)
+    - Try to mix the emoji sketch with the classifier sketch, when a different gesture is detected, type an emoji on the screen.
+    - Or add any kinds of output to the Arduino sketch, e.g. light up LEDs.
+  - Training hand pose model
+    - Hand pose tracking + KNN Classification, [p5 web editor code](https://editor.p5js.org/yining/sketches/uUwg0z9Z5), [demo video](https://www.loom.com/share/f81cf908e5b7404ba0071902019d67c2)
+      - After getting the results, add some output based on the results.
+
+2. Document the process of the above exercise with images and a short video.
+
+(Publish 2 on your blog and put your blog link below)
+
+# Questions?
+* add your question here
+
+# Add your name/link to your assignment below
+- Your name, [Project name](Project Link), Project Description
