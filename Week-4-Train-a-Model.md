@@ -5,7 +5,11 @@
     - Or add any kinds of output to the Arduino sketch, e.g. light up LEDs.
   - Training hand pose model
     - Hand pose tracking + KNN Classification, [p5 web editor code](https://editor.p5js.org/yining/sketches/uUwg0z9Z5), [demo video](https://www.loom.com/share/f81cf908e5b7404ba0071902019d67c2)
-      - After getting the results, add some output based on the results.
+    - Hand pose tracking + Neural Network, [demo video](https://www.loom.com/share/420fa5941dea411491af817011622c86)
+      - [Collect date](https://editor.p5js.org/yining/sketches/dCoPm-Opb)
+      - [Train the model](https://editor.p5js.org/yining/sketches/IrBFfXbSF)
+      - [Run the model](https://editor.p5js.org/yining/sketches/6cFF9-L-Z)
+    - After getting the results, add some output based on the results.
 
 2. Document the process of the above exercise with images and a short video.
 
