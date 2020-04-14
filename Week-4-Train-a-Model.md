@@ -1,5 +1,5 @@
 # Homework:
-1. Choose one of the workshops below
+1. Choose one of the workshops below, try to train a model, prepare the dataset, if the model doesn't work well, improve its performance by collecting/cleaning up the data, tweak model's hyperparameters, add more layers to the model.
   - Training your own gesture classifier, [Guide](../Examples/GestureToEmoji)
     - Try to mix the emoji sketch with the classifier sketch, when a different gesture is detected, type an emoji on the screen.
     - Or add any kinds of output to the Arduino sketch, e.g. light up LEDs.
