@@ -14,4 +14,4 @@
 - Jason Tse, [Object Detection on Raspberry Pi](https://jason1996429.wordpress.com/2020/04/11/machine-learning-for-pcomp-wk-3-run-a-model-on-raspberry-pi/), Detecting object with TensorFlow Lite on a Raspberry Pi 3B+ w/ PiCamera
 - Jasper Wang, [Sine Wave](https://jasperwang.org/ml-for-pcomp/week_2/).
 - KJ Ha, [Assignment 2](https://www.kyungjooha.com/post/ml4pcomp-assignment-2)
-- Stacy Yuan, [Assignment 2 - Drawing with magic wand](https://medium.com/stacys-itp-blog/assignment2-drawing-with-the-magic-wand-a37adb31d20f)
+- Stacy Yuan, [Assignment 2 - Drawing with the magic wand](https://medium.com/stacys-itp-blog/assignment2-drawing-with-the-magic-wand-a37adb31d20f)
