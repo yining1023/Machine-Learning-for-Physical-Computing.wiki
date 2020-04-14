@@ -1,2 +1,3 @@
 - [Week 2 Classification](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2020-Spring-Week-2-Classification)
 - [Week 3 Run a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/Week-3-Run-a-Model)
+- [Week 4 Train a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/Week-4-Train-a-Model)
