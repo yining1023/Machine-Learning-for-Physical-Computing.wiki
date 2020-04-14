@@ -16,3 +16,4 @@
 - KJ Ha, [Assignment 2](https://www.kyungjooha.com/post/ml4pcomp-assignment-2)
 - Stacy Yuan, [Assignment 2 - Drawing with the magic wand](https://medium.com/stacys-itp-blog/assignment2-drawing-with-the-magic-wand-a37adb31d20f)
 - Oliver-Rose, [[Assignment 2](https://wp.nyu.edu/itportfolio_oliver_rose/2020/04/13/ml4pcomp/)] 
+- Siyuan Zan, [Assignment 2](https://www.siyuanzan.com/assignment2)
