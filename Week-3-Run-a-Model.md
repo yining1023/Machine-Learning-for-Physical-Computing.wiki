@@ -17,3 +17,4 @@
 - Stacy Yuan, [Assignment 2 - Drawing with the magic wand](https://medium.com/stacys-itp-blog/assignment2-drawing-with-the-magic-wand-a37adb31d20f)
 - Oliver-Rose, [[Assignment 2](https://wp.nyu.edu/itportfolio_oliver_rose/2020/04/13/ml4pcomp/)] 
 - Siyuan Zan, [Assignment 2](https://www.siyuanzan.com/assignment2)
+- Dylan Dawkins, [Hand-pose in Unity](https://dylandawkinsblog.wordpress.com/2020/04/15/289/)
