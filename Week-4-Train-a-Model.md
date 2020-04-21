@@ -23,3 +23,4 @@
 - Jason Tse, [Mystic Artist](https://editor.p5js.org/jasontsemf/sketches/ZwhfHZBWt), Mystic art/spell casting experience inspired by the movie “Doctor Strange”
 - Stacy Yuan, [Assignment3](https://medium.com/stacys-itp-blog/assignment3-train-a-model-2d6a9dbce91f)
 - KJ Ha, [Assignment 3](https://www.kyungjooha.com/post/ml4pcomp-assignment-3)
+- Shannel [Assignment 3: Hand Posing](https://www.shanneldoshi.com/blog/2020/4/21/hand-posing-one-amp-two)
