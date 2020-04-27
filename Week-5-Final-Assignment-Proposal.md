@@ -73,4 +73,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 # Add your name/link to your final proposal below
 - Your name, [Project name](Project Link), Project Description
-- Jason Tse, [Project SideMirror](https://wordpress.com/block-editor/post/jason1996429.wordpress.com/1255), Get to know what's happening behind you without turning your head around, with Project SideMirror.
+- Jason Tse, [Project SideMirror](https://wordpress.com/block-editor/post/jason1996429.wordpress.com/1255), Get to know what's happening behind you without turning your head around.
