@@ -76,3 +76,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Jason Tse, [Project SideMirror](https://wordpress.com/block-editor/post/jason1996429.wordpress.com/1255), Get to know what's happening behind you without turning your head around.
 - Shannel [The Bark Bowl](https://www.shanneldoshi.com/blog/2020/4/27/ml-for-pcomp-final-project)
 - Yen [Thor](https://web.hosting.nyu.edu/uncategorized/thor/)
+- Stacy Yuan, [Emoji World](https://medium.com/stacys-itp-blog/final-concept-emoji-world-ff24dda35461)
