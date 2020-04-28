@@ -81,3 +81,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - KJ Ha [Final Project Idea(s)](https://www.kyungjooha.com/post/ml4pcomp-assignment-4)
 - Lulu [Bamboo Troops](https://jiaolyuluwebsite.netlify.app/course/ml/post.3/)
 - Dylan [Harry Potter Wand](https://dylandawkinsblog.wordpress.com/2020/04/28/machine-learning-for-pcomp-final-project-proposal/)
+- Max and Aditya [Package Watcher / Smart Fridge](https://docs.google.com/presentation/d/1H2s7axSaWZYrU3D2-yYu70H-a8l3ALm46RZcGaS5Itc/edit?usp=sharing)
