@@ -80,3 +80,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Oliver-Rose [Gesture-Responsive Appendage](http://wp.nyu.edu/itportfolio_oliver_rose/2020/04/28/ml4pcomp-final-project-proposal/)
 - KJ Ha [Final Project Idea(s)](https://www.kyungjooha.com/post/ml4pcomp-assignment-4)
 - Lulu [Bamboo Troops](https://jiaolyuluwebsite.netlify.app/course/ml/post.3/)
+- Dylan [Harry Potter Wand](https://dylandawkinsblog.wordpress.com/2020/04/28/machine-learning-for-pcomp-final-project-proposal/)
