@@ -77,3 +77,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Shannel [The Bark Bowl](https://www.shanneldoshi.com/blog/2020/4/27/ml-for-pcomp-final-project)
 - Yen [Thor](https://web.hosting.nyu.edu/uncategorized/thor/)
 - Stacy Yuan, [Emoji World](https://medium.com/stacys-itp-blog/final-concept-emoji-world-ff24dda35461)
+-Oliver-Rose [Gesture-Responsive Appendage](http://wp.nyu.edu/itportfolio_oliver_rose/2020/04/28/ml4pcomp-final-project-proposal/)
