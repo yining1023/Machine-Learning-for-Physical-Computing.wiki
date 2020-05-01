@@ -23,5 +23,6 @@
 - Jason Tse, [Mystic Artist](https://editor.p5js.org/jasontsemf/sketches/ZwhfHZBWt), Mystic art/spell casting experience inspired by the movie “Doctor Strange”
 - Stacy Yuan, [Assignment3](https://medium.com/stacys-itp-blog/assignment3-train-a-model-2d6a9dbce91f)
 - KJ Ha, [Assignment 3](https://www.kyungjooha.com/post/ml4pcomp-assignment-3)
+- Russell Ladson - Week 4 (http://www.russellladson.com/machine-learning-for-physical-computing/machine-learning-for-physical-computing-week-4-train-a-model)
 - Shannel [Assignment 3: Hand Posing](https://www.shanneldoshi.com/blog/2020/4/21/hand-posing-one-amp-two)
 - Siyuan & Lulu [Gesture Training](https://jiaolyuluwebsite.netlify.app/course/ml/post.2/), We just follow the workshop done at class and clasify the same gesture.
