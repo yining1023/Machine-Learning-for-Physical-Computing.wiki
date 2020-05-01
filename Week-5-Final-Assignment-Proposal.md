@@ -82,3 +82,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Lulu [Bamboo Troops](https://jiaolyuluwebsite.netlify.app/course/ml/post.3/)
 - Dylan [Harry Potter Wand](https://dylandawkinsblog.wordpress.com/2020/04/28/machine-learning-for-pcomp-final-project-proposal/)
 - Max and Aditya [Package Watcher / Smart Fridge](https://docs.google.com/presentation/d/1H2s7axSaWZYrU3D2-yYu70H-a8l3ALm46RZcGaS5Itc/edit?usp=sharing)
+- Russell Ladson - [Week 5](http://www.russellladson.com/machine-learning-for-physical-computing/machine-learning-for-physical-computing-week-5-final-project-proposal)
