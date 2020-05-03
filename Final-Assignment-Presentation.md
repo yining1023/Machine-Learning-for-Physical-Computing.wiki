@@ -1,5 +1,5 @@
 # Notes
-Final assignment presentations are on **Tuesday, May 5th, at 6:30 - 9:00 pm**. Everyone will have 10 mins(+1 min for transition) to present their project and get some feedback from the guests. Here a list of things to talk about during the presentation:
+Final assignment presentations are on **Tuesday, May 5th, at 6:30 - 9:00 pm**. Everyone will have 8 mins(+1 min for transition) to present their project and get some feedback from the guests. Here a list of things to talk about during the presentation:
 
 * Your name and background
 * Your idea, a brief description of your final assignment
