@@ -2,3 +2,4 @@
 - [Week 3 Run a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/Week-3-Run-a-Model)
 - [Week 4 Train a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/Week-4-Train-a-Model)
 - [Week 5 Final Assignment Proposal](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/Week-5-Final-Assignment-Proposal)
+- [Final Assignment Presentaion](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/Final-Assignment-Presentation)
