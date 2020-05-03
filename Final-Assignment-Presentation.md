@@ -14,7 +14,6 @@ Please document your final assignment on your blog or GitHub pages, and add your
 # Presentation Schedules
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
-
 - 6:30 Welcome!
 - 6:32 Lanni
 - 6:41 Siyuan
