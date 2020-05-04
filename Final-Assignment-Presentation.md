@@ -19,7 +19,8 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:41 Siyuan
 - 6:50 Stacy
 - 6:59 Jasper
-- 7:08 Jason
+- 7:08 Jason [Jason Tse](https://jasontsemf.github.io/), [Project SideMirror](https://github.com/jasontsemf/ProjectSideMirror), Get to know what's happening behind you without turning your head around.
+
 - 7:17 Oliver-Rose
 
 ### BREAK 7:26 - 7:38
