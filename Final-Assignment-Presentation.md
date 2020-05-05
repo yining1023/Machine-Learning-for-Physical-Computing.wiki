@@ -25,7 +25,7 @@ Please add your name/link to your final project below. This is random order, fee
 
 ### BREAK 7:26 - 7:38
 
-- 7:39 Lu Lyu
+- 7:39 Lu Lyu, [bamboo troops](https://jiaolyuluwebsite.netlify.app/course/ml/post.4/), Using Kongfu to fight in a dizzy bamboo forest
 - 7:48 Hyunseo
 - 7:57 Russell
 - 8:06 Aditya + Max
