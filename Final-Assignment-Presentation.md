@@ -16,7 +16,7 @@ Please add your name/link to your final project below. This is random order, fee
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
 - 6:30 Welcome!
 - 6:32 Lanni + Yen [To eat or not to eat? This is the ?](https://web.hosting.nyu.edu/machine-learning-for-physical-computing/final-project/)
-- 6:41 Siyuan
+- 6:41 Siyuan [final](https://www.siyuanzan.com/final-proposal-1)
 - 6:50 Stacy [Emoji World](https://medium.com/stacys-itp-blog/final-concept-emoji-world-ff24dda35461)
 - 6:59 Shannel [The Bark Bowl](https://www.shanneldoshi.com/blog/2020/4/27/ml-for-pcomp-final-project)
 - 7:08 [Jason Tse](https://jasontsemf.github.io/), [Project SideMirror](https://github.com/jasontsemf/ProjectSideMirror), Get to know what's happening behind you without turning your head around.
