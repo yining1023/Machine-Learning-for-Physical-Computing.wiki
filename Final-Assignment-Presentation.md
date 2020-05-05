@@ -30,7 +30,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 7:57 Russell
 - 8:06 Aditya + Max
 - 8:15 Clareese
-- 8:24 KJ
+- 8:24 KJ, [Water Your Plant](https://www.kyungjooha.com/post/ml4pcomp-final-assignment),  Simple watering system using Teachable Machine
 - 8:33 Shannel
 - 8:42 Dylan
 - 8:51 Yen
