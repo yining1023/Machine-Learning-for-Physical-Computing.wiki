@@ -32,6 +32,6 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:15 Clareese
 - 8:24 KJ, [Water Your Plant](https://www.kyungjooha.com/post/ml4pcomp-final-assignment),  Simple watering system using Teachable Machine
 - 8:33 Dylan
-- 8:42 Yen
+- 8:42 Yen [To eat or not to eat? This is the ?](https://web.hosting.nyu.edu/machine-learning-for-physical-computing/final-project/) 
 - 8:51 Jasper [Wake-up Word Detection Training](https://jasperwang.org/ml-for-pcomp/final_project/) 
 
