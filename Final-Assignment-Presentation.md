@@ -31,6 +31,6 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:06 Aditya + Max
 - 8:15 Clareese
 - 8:24 KJ, [Water Your Plant](https://www.kyungjooha.com/post/ml4pcomp-final-assignment),  Simple watering system using Teachable Machine
-- 8:33 Dylan
+- 8:33 Dylan [TM + Harry Potter](https://www.dylandawkins.com/tm-hp)
 - 8:42 Jasper [Wake-up Word Detection Training](https://jasperwang.org/ml-for-pcomp/final_project/) 
 
