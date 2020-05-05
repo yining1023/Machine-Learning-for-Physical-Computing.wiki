@@ -34,4 +34,4 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:33 Shannel
 - 8:42 Dylan
 - 8:51 Yen
-- Jasper (https://jasperwang.org/ml-for-pcomp/final_project/) [wake-up Word Training]
+- Jasper [wake-up Word Training](https://jasperwang.org/ml-for-pcomp/final_project/) 
