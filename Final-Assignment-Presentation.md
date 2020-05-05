@@ -15,7 +15,7 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
 - 6:30 Welcome!
-- 6:32 Lanni
+- 6:32 Lanni + Yen [To eat or not to eat? This is the ?](https://web.hosting.nyu.edu/machine-learning-for-physical-computing/final-project/)
 - 6:41 Siyuan
 - 6:50 Stacy
 - 6:59 Shannel [The Bark Bowl](https://www.shanneldoshi.com/blog/2020/4/27/ml-for-pcomp-final-project)
@@ -32,6 +32,5 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:15 Clareese
 - 8:24 KJ, [Water Your Plant](https://www.kyungjooha.com/post/ml4pcomp-final-assignment),  Simple watering system using Teachable Machine
 - 8:33 Dylan
-- 8:42 Yen [To eat or not to eat? This is the ?](https://web.hosting.nyu.edu/machine-learning-for-physical-computing/final-project/) 
-- 8:51 Jasper [Wake-up Word Detection Training](https://jasperwang.org/ml-for-pcomp/final_project/) 
+- 8:42 Jasper [Wake-up Word Detection Training](https://jasperwang.org/ml-for-pcomp/final_project/) 
 
