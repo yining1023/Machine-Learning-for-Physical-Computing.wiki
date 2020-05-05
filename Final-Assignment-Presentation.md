@@ -18,7 +18,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:32 Lanni
 - 6:41 Siyuan
 - 6:50 Stacy
-- 6:59 Shannel (The Bark Bowl)[https://www.shanneldoshi.com/blog/2020/4/27/ml-for-pcomp-final-project]
+- 6:59 Shannel [The Bark Bowl](https://www.shanneldoshi.com/blog/2020/4/27/ml-for-pcomp-final-project)
 - 7:08 [Jason Tse](https://jasontsemf.github.io/), [Project SideMirror](https://github.com/jasontsemf/ProjectSideMirror), Get to know what's happening behind you without turning your head around.
 
 - 7:17 Oliver-Rose
