@@ -19,3 +19,4 @@
 - Siyuan Zan, [Assignment 2](https://www.siyuanzan.com/assignment2)
 - Dylan Dawkins, [Hand-pose in Unity](https://dylandawkinsblog.wordpress.com/2020/04/15/289/)
 - Russell Ladson - [Week 3](http://www.russellladson.com/machine-learning-for-physical-computing/machine-learning-for-physical-computing-week-3-run-a-model)
+- Aditya Jain [Week 3 — show video feed if hand detected](https://editor.p5js.org/adityajain15/present/V83zhoqTO)
