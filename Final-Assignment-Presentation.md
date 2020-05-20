@@ -28,7 +28,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 7:48 Hyunseo [Recycling model](https://hyunseo100.wordpress.com/2020/05/05/final-presentation/)
 - 7:57 Russell
 - 8:06 Aditya + Max
-- 8:15 Clareese
+- 8:15 Clareese [Neon Lights](https://prototypingthemargins.tumblr.com/)
 - 8:24 KJ, [Water Your Plant](https://www.kyungjooha.com/post/ml4pcomp-final-assignment),  Simple watering system using Teachable Machine
 - 8:33 Dylan [TM + Harry Potter](https://www.dylandawkins.com/tm-hp)
 - 8:42 Jasper [Wake-up Word Detection Training](https://jasperwang.org/ml-for-pcomp/final_project/) 
