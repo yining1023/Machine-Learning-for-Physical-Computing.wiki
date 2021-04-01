@@ -1,0 +1,13 @@
+# Homework:
+- Workshop:
+  1. Choose one of the teachable machine models(image/sound/pose classification), train it with your own classes and send the results to your Arduino board to light LEDs(or any other output). [Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/TeachableMachineArduino)
+  2. Document the process of the above exercise with images and a short video.
+  3. Write down or sketch out other than LEDs what would you like the output to be? a motor that rotates to [sort candies](https://experiments.withgoogle.com/tiny-sorter), or a [powerswitch tail](https://www.adafruit.com/product/268) that can be connected to Arduino and light up a regular lamp at home, or power other electric devices at home, e.g. [Objectifier Spatial Programming](https://experiments.withgoogle.com/ai/objectifier-spatial-programming).
+
+(Publish 2. and 3. on your blog and put your blog link below)
+
+# Questions?
+* add your question here
+
+# Add your name/link to your assignment below
+- Your name, [Project name](Project Link), Project Description
