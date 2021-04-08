@@ -15,3 +15,4 @@
 - Ji Park, [LED](https://jiparkitp.tumblr.com/post/647647195355545600/week-2-workshop)
 - Youming Zhang [faces](https://github.com/yzhang33/ML4Pcom/tree/main/smilefacesadface)
 - David Currie [colorCoder](https://davidalexandercurrie.com/blog/teachable-machine-sound-x-color/)
+- Beste Saylar [Week2](https://www.bestesaylar.com/machine_learning)
