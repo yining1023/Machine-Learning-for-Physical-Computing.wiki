@@ -12,3 +12,4 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Kyungah Kim, [Week1](https://www.kyungahkimitp.com/machine-learning/week-1)
+- Ji Park, [LED](https://jiparkitp.tumblr.com/post/647647195355545600/week-2-workshop)
