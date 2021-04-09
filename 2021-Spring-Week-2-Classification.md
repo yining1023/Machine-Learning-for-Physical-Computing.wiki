@@ -16,3 +16,4 @@
 - Youming Zhang [faces](https://github.com/yzhang33/ML4Pcom/tree/main/smilefacesadface)
 - David Currie [colorCoder](https://davidalexandercurrie.com/blog/teachable-machine-sound-x-color/)
 - Beste Saylar [Week2](https://www.bestesaylar.com/machine_learning)
+- Keunjung Bae [Week2](http://www.keunjungbae.com/2021/04/08/machine-learning-in-pcom-week-01/)
