@@ -8,7 +8,7 @@
 
 3. Start thinking about the input and output that you are mostly interested in for your project, document it in your blog post. [Miro board](https://miro.com/welcomeonboard/uyXlHqtZ5kjw9xmEbamOuRkK9YiYhC4iLzhd4ptIGMCttypj8o4C7SfH5GV1MzUY)
 
-(Publish 2 on your blog and put your blog link below)
+(Publish 2 and 3 on your blog and put your blog link below)
 
 # Questions?
 * add your question here
