@@ -14,4 +14,4 @@
 * add your question here
 
 # Add your name/link to your assignment below
-- Your name, [Project name](Project Link), Project Description
+- Ji Park, [week3](https://jiparkitp.tumblr.com/post/648014972184674304/week-3)
