@@ -1,9 +1,9 @@
 # Homework:
 1. Choose one of the workshops below, try to train a model, prepare the dataset, if the model doesn't work well, improve its performance by collecting/cleaning up the data, tweak model's hyperparameters, add more layers to the model.
-  - Training your own gesture classifier, [Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/GestureToEmoji), ABC Gestures to 3 LEDs, [Guide](../Examples/ABCGestures)
+  - Training your own gesture classifier: Gestures2Emojis([Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/GestureToEmoji)), ABC Gestures to 3 LEDs([Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/ABCGestures))
     - Try to mix the emoji sketch with the classifier sketch, when a different gesture is detected, type an emoji on the screen.
     - Or add any kinds of output to the Arduino sketch, e.g. light up LEDs.
-    - or train more than 2 gestures
+    - Or train more than 2 gestures
   - Training hand pose model
     - Hand pose tracking + KNN Classification, [p5 web editor code](https://editor.p5js.org/yining/sketches/uUwg0z9Z5), [demo video](https://www.loom.com/share/f81cf908e5b7404ba0071902019d67c2)
     - Hand pose tracking + Neural Network, [demo video](https://www.loom.com/share/420fa5941dea411491af817011622c86)
