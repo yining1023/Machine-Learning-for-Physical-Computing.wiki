@@ -18,3 +18,4 @@
 - Youming, [handpose control](https://github.com/yzhang33/ML4Pcom/tree/main/handposemotorcontrol)
 - Yony, [driving a car with handpose](https://wp.nyu.edu/yonatanrozin/ml5-car/)
 - Beste, [Running Magic Wand](https://www.bestesaylar.com/machine_learning)
+- Yining, [My project](https://github.com/yining1023)
