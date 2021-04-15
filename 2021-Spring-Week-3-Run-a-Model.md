@@ -15,3 +15,4 @@
 
 # Add your name/link to your assignment below
 - Ji Park, [week3](https://jiparkitp.tumblr.com/post/648014972184674304/week-3)
+- Kyungah Kim, [week3](https://www.kyungahkimitp.com/machine-learning/week-3)
