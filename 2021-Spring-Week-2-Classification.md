@@ -18,4 +18,3 @@
 - Beste Saylar [Week2](https://www.bestesaylar.com/machine_learning)
 - Keunjung Bae [Week2](http://www.keunjungbae.com/2021/04/08/machine-learning-in-pcom-week-01/)
 - Yonatan Rozin, [KNN Mask Classifier](https://wp.nyu.edu/yonatanrozin/knn-mask-classifier/)
-- Duncan Figurski, [Week 2](https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/04/08/ml-for-pcomp/)
