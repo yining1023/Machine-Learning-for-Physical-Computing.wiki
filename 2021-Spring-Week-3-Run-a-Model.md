@@ -19,3 +19,4 @@
 - Yony, [driving a car with handpose](https://wp.nyu.edu/yonatanrozin/ml5-car/)
 - Beste, [Running Magic Wand](https://www.bestesaylar.com/machine_learning)
 - Yining, [My project](https://github.com/yining1023)
+- Duncan, [Week 3, Wheel of Destiny](https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/04/15/week-4-blog/)
