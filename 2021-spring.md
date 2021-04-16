@@ -1,5 +1,5 @@
 - [Week 2 Classification](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2021-Spring-Week-2-Classification)
 - [Week 3 Run a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2021-Spring-Week-3-Run-A-Model)
-- [Week 4 Train a Model]()
-- [Week 5 Final Assignment Proposal]()
-- [Final Assignment Presentaion]()
+- [Week 4 Train a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2021-Spring-Week-4-Train-a-Model)
+- [Week 5 Final Assignment Proposal](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2021-Spring-Final-Assignment-Proposal)
+- [Final Assignment Presentaion](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2021-Spring-Final-Assignment-Presentaion)
