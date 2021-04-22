@@ -61,6 +61,7 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - [Made with Runway](https://runwayml.com/madewith)
 
 ## Resources:
+- [Workshops from ml4pc](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples)
 - [How-to Get Started with Machine Learning on Arduino](https://medium.com/tensorflow/how-to-get-started-with-machine-learning-on-arduino-7daf95b4157)
 - [TensorFlow Lite for Microcontrollers](https://www.tensorflow.org/lite/microcontrollers/overview)
 - Tiny ml workshop, [gesture to emoji](https://github.com/sandeepmistry/aimldevfest-workshop-2019)
