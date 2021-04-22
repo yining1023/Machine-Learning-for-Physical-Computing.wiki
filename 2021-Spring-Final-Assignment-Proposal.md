@@ -30,7 +30,8 @@ Document the above elements in a blog post. Add links to your blog post below.
 
 ## Get started:
 You can start your project proposal by thinking about -
-- What model do you like the best? any model from Tensorflow(Tensorflow lite), ml5js, Tensorflow.js, and Runway.
+- What kind of input and output are you interested in? [Miro board](https://miro.com/welcomeonboard/uyXlHqtZ5kjw9xmEbamOuRkK9YiYhC4iLzhd4ptIGMCttypj8o4C7SfH5GV1MzUY) from week 3.
+- What model do you like the best? any model from Tensorflow(Tensorflow lite), ml5js, Tensorflow.js.
 - Are there some existing, related or similar project: drawings, images, videos, sounds, text
 - Are there some code examples that might be helpful: your own sketches and/or other people's sketches.
 - The context of your project? Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
