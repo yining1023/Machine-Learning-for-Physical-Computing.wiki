@@ -24,4 +24,5 @@
 - Yining [My project](https://github.com/yining1023/Machine-Learning-for-Physical-Computing), my project
 - Ji [Rock Scissor Paper](https://jiparkitp.tumblr.com/post/649098052403118080/week4)
 - Youming [gesture to emoji](https://github.com/yzhang33/ML4Pcom/tree/main/trainingGesture)
+- Duncan, [Hand Sampler](https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/04/22/train-a-model/)
 
