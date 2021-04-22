@@ -22,4 +22,5 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Yining [My project](https://github.com/yining1023/Machine-Learning-for-Physical-Computing), my project
+- Ji [Rock Scissor Paper](https://jiparkitp.tumblr.com/post/649098052403118080/week4)
 
