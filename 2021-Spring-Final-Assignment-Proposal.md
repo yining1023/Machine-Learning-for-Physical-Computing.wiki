@@ -78,3 +78,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Kyungah Kim, [final proposal], (https://www.kyungahkimitp.com/machine-learning/week-5)
 - Beste Saylar, [final proposal], (https://www.bestesaylar.com/machine_learning)
 - Duncan Figurski, [final proposal], (https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/04/29/final-project-proposal/)
+- Yonatan Rozin, [final proposeal](https://wp.nyu.edu/yonatanrozin/printer-robot/)
