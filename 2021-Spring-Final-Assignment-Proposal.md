@@ -80,3 +80,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Duncan Figurski, [final proposal], (https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/04/29/final-project-proposal/)
 - Yonatan Rozin, [final proposal](https://wp.nyu.edu/yonatanrozin/printer-robot/)
 - Stuti Mohgaonkar & Yona Ngo, [final proposal](https://www.figma.com/file/wYEsCA3iaw7KNDgAOdRGfd/Not-Zizi?node-id=0%3A1)
+- DonNan Dai, [final proposal] (https://www.figma.com/file/3IKA4NvFgK2Q4ZJ7LepUNY/ML-for-Pcomp?node-id=0%3A1)
