@@ -75,3 +75,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 
 # Add your name/link to your final proposal below
 - Ji Park, [final project proposal], (https://jiparkitp.tumblr.com/post/649545652838219776/final-project-proposal)
+- Kyungah Kim, [final proposal], (https://www.kyungahkimitp.com/machine-learning/week-5)
