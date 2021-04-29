@@ -79,3 +79,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Beste Saylar, [final proposal], (https://www.bestesaylar.com/machine_learning)
 - Duncan Figurski, [final proposal], (https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/04/29/final-project-proposal/)
 - Yonatan Rozin, [final proposal](https://wp.nyu.edu/yonatanrozin/printer-robot/)
+- Stuti Mohgaonkar & Yona Ngo, [final proposal](https://www.figma.com/file/wYEsCA3iaw7KNDgAOdRGfd/Not-Zizi?node-id=0%3A1)
