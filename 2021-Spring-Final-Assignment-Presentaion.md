@@ -15,3 +15,21 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
 - 6:30 Welcome!
+- 6:32 Beste Saylar
+- 6:41 Keunjung Bae
+- 6:50 Kyungah Kim
+- 6:59 Ji (Jieun) Park
+- 7:08 Nicholas Boss
+- 7:17 Yonatan Rozin
+
+### BREAK 7:26 - 7:38
+
+- 7:39 Youming Zhang
+- 7:48 Duncan Figurski
+- 7:57 Vania Xiang
+- 8:06 DongNan(Yunmeng) Dai
+- 8:15 Yona (Phuong) Ngo and Stuti Mohgaonkar
+- 8:24 Anh Le
+- 8:33 David Currie
+- 8:42 Natalie Fajardo
+
