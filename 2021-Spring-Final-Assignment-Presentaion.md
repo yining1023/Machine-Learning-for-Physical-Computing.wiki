@@ -20,7 +20,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:41 Keunjung Bae [Dispenser](http://www.keunjungbae.com/2021/05/06/machine-learning-in-pcom-final/)
 - 6:50 Kyungah Kim [pose corrector] (https://www.kyungahkimitp.com/machine-learning/week-6)
 - 6:59 Ji (Jieun) Park [Final](https://jiparkitp.tumblr.com/post/650358574688681985/final-project)
-- 7:08 Nicholas Boss
+- 7:08 Nicholas Boss [Final](https://www.notion.so/ML-for-PComp-Final-29664f320137494896e0bc2ccd0e6f8d)
 - 7:17 Yonatan Rozin
 
 ### BREAK 7:26 - 7:38
