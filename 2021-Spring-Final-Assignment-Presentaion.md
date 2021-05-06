@@ -1,7 +1,6 @@
 # Notes
 Final assignment presentations are on **Thursday, May 6th, at 6:30 - 9:00 pm**. Everyone will have 10 mins(+1 min for transition) to present their projects. Here a list of things to talk about during the presentation:
 
-* Your name and background
 * Your idea, a brief description of your final assignment
 * Context: How will people use/interact with it?
 * Demo or show a video of the results of your project
@@ -10,6 +9,8 @@ Final assignment presentations are on **Thursday, May 6th, at 6:30 - 9:00 pm**. 
 * Next steps: If you had more time to work on this, what would you do next?
 
 Please document your final assignment on your blog or GitHub pages, and add your link below. This is due **May 12th**.
+
+[Google doc](https://docs.google.com/document/d/1iTgqlIqBEIUlrO2thXfjp-JQHNSUzRCxLrpEPXuBEZw/edit?usp=sharing) for giving feedbacks to your classmates.
 
 # Presentation Schedules
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
