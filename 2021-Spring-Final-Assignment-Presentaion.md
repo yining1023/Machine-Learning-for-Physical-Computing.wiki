@@ -19,7 +19,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:32 Beste Saylar
 - 6:41 Keunjung Bae
 - 6:50 Kyungah Kim
-- 6:59 Ji (Jieun) Park
+- 6:59 Ji (Jieun) Park [Final](https://jiparkitp.tumblr.com/post/650358574688681985/final-project)
 - 7:08 Nicholas Boss
 - 7:17 Yonatan Rozin
 
