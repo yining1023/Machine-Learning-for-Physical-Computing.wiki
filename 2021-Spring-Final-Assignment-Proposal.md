@@ -83,3 +83,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - DonNan Dai, [final proposal] (https://www.figma.com/file/3IKA4NvFgK2Q4ZJ7LepUNY/ML-for-Pcomp?node-id=0%3A1)
 - Nick Boss, [final project](https://www.notion.so/Final-Project-Proposal-420fdcc15e684b3ab4e5b067820b42b7)
 - Youming Zhang [final proposal](https://github.com/yzhang33/ML4Pcom/tree/main/punchgame)
+- Natalie Fajardo, [final proposal], (https://nataliefajardo.com/machine-learning-for-pcomp-final-project-proposal)
