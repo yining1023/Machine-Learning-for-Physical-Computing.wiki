@@ -84,3 +84,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Nick Boss, [final project](https://www.notion.so/Final-Project-Proposal-420fdcc15e684b3ab4e5b067820b42b7)
 - Youming Zhang [final proposal](https://github.com/yzhang33/ML4Pcom/tree/main/punchgame)
 - Natalie Fajardo, [final proposal], (https://nataliefajardo.com/machine-learning-for-pcomp-final-project-proposal)
+- David Currie, [final](https://davidalexandercurrie.com/blog/final-project-proposal/)
