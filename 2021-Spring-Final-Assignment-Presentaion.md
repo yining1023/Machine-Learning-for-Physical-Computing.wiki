@@ -25,7 +25,7 @@ Please add your name/link to your final project below. This is random order, fee
 ### BREAK 7:26 - 7:38
 
 - 7:39 Youming Zhang
-- 7:48 Duncan Figurski
+- 7:48 Duncan Figurski [Final Blog Post](https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/05/06/ml-for-pcomp-final/)
 - 7:57 Vania Xiang
 - 8:06 DongNan(Yunmeng) Dai
 - 8:15 Yona (Phuong) Ngo and Stuti Mohgaonkar
