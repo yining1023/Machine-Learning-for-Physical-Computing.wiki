@@ -29,7 +29,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 7:48 Duncan Figurski [Final Blog Post](https://wp.nyu.edu/tischschoolofthearts-duncanfigurski/2021/05/06/ml-for-pcomp-final/)
 - 7:57 Vania Xiang
 - 8:06 DongNan(Yunmeng) Dai
-- 8:15 Yona (Phuong) Ngo and Stuti Mohgaonkar
+- 8:15 Yona (Phuong) Ngo and Stuti Mohgaonkar [The accountability companion](https://blog-stuti-mohgaonkar.netlify.app/blog/the-accountablility-companion/)
 - 8:24 Anh Le (and Viola He) [TBD](https://itp.anhle.work/Week-10-42d2016b3aa74ed4a2ad6b317beedff6)
 - 8:33 David Currie [Synth Assistant](https://davidalexandercurrie.com/blog/synth-assistant/)
 - 8:42 Natalie Fajardo [PoseNet Rhythm Game](https://nataliefajardo.com/machine-learning-for-pcomp-final-project-proposal)
