@@ -16,7 +16,7 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
 - 6:30 Welcome!
-- 6:32 Beste Saylar[Ready to Order](https://www.bestesaylar.com/machine_learning),[slides](https://docs.google.com/presentation/d/1DE9JDwrqXqGDY3ByhL17UhnnabGrUxhegIWe3_dpbw0/edit?usp=sharing)
+- 6:32 Beste Saylar [Ready to Order](https://www.bestesaylar.com/machine_learning),[slides](https://docs.google.com/presentation/d/1DE9JDwrqXqGDY3ByhL17UhnnabGrUxhegIWe3_dpbw0/edit?usp=sharing)
 - 6:41 Keunjung Bae
 - 6:50 Kyungah Kim
 - 6:59 Ji (Jieun) Park [Final](https://jiparkitp.tumblr.com/post/650358574688681985/final-project)
