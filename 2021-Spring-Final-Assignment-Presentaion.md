@@ -32,5 +32,5 @@ Please add your name/link to your final project below. This is random order, fee
 - 8:15 Yona (Phuong) Ngo and Stuti Mohgaonkar
 - 8:24 Anh Le
 - 8:33 David Currie
-- 8:42 Natalie Fajardo
+- 8:42 [Natalie Fajardo](https://nataliefajardo.com/) [PoseNet RhythmGame](https://nataliefajardo.com/machine-learning-for-pcomp-final-project-proposal)
 
