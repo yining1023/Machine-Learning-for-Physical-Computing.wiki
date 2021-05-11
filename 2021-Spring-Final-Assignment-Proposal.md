@@ -85,4 +85,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Youming Zhang [final proposal](https://github.com/yzhang33/ML4Pcom/tree/main/punchgame)
 - Natalie Fajardo, [final proposal], (https://nataliefajardo.com/machine-learning-for-pcomp-final-project-proposal)
 - David Currie, [final](https://davidalexandercurrie.com/blog/final-project-proposal/)
-- Keunjung Bae, [final proposal], (http://www.keunjungbae.com/2021/04/29/machine-learning-in-pcom-final-proposal/)
+- Keunjung Bae, [[final proposal](http://www.keunjungbae.com/2021/04/29/machine-learning-in-pcom-final-proposal/)],
