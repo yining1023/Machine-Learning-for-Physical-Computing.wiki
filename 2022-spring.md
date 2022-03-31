@@ -1,0 +1,5 @@
+- [Week 2 Classification](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2022-Spring-Week-2-Classification)
+- [Week 3 Run a Model]
+- [Week 4 Train a Model]
+- [Week 5 Final Assignment Proposal]
+- [Final Assignment Presentation
