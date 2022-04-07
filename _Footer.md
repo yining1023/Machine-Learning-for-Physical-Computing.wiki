@@ -1,1 +1,0 @@
-* Qiongting Zhang, "[Sleepiness Alert](https://wp.nyu.edu/tischschoolofthearts-voruin/2022/04/07/week-2-classification/)", use pose detection with Teachable Machine, alert when you feel sleepy at work/study.
