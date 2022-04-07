@@ -1,0 +1,1 @@
+Lorena : https://loloitp.blogspot.com/2022/03/mlxarduino-class-2-teachable-machine.html
