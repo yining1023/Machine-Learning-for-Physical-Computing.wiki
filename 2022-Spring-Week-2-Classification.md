@@ -17,4 +17,6 @@
 
 - Nati Tsegaye [Pose Classifier with Teachable Machine](https://github.com/NatiTsegaye/ML4PC/tree/main/week2), Mask On/OFF
 
+- Tatiana Trebisacci [Sound Classifier, Which Color?] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning) Is the LED red or yellow?
+
 
