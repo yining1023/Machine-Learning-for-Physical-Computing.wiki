@@ -20,4 +20,5 @@
 - Tatiana Trebisacci [Sound Classifier, Which Color?] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning) Is the LED red or yellow?
 * Qiongting Zhang, "[Sleepiness Alert](https://wp.nyu.edu/tischschoolofthearts-voruin/2022/04/07/week-2-classification/)", use pose detection with Teachable Machine, alert when you feel sleepy at work/study.
 - Martha https://marthajanicki.notion.site/Google-Teachable-Machine-Sounds-35ba02a8602c49e49ece484e9a859cf2
+- Sara [Hi & Bye](https://wp.nyu.edu/sararo/2022/04/07/sound-classification/) 
 
