@@ -15,6 +15,8 @@
 
 - Stanley Walker [Image Classifier with Lucid Doodle](https://candied-primula-8e4.notion.site/Week-2-Teachable-Machine-Lights-01a9abbead1f4c92a91f52f461949971), Lucid Doodle Image Classifier
 
+- Yves Fogel [Voice Command LEDs] (https://wp.nyu.edu/tischschoolofthearts-yvesfogelblog/teachable-leds/), Voice Control LED strips responding to colors Red, Green and Blue
+
 - Nati Tsegaye [Pose Classifier with Teachable Machine](https://github.com/NatiTsegaye/ML4PC/tree/main/week2), Mask On/OFF
 
 - Tatiana Trebisacci [Sound Classifier, Which Color?] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning) Is the LED red or yellow?
