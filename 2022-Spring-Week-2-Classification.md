@@ -13,5 +13,5 @@
 - Your name, [Project name](Project Link), Project Description
 - Mohamed Ihsan [Image Classifer](https://www.notion.so/Week-2-Teachable-Machines-Pokedex-46113e226e48426d9b02749f6767432e), Pokemon Types Image Classifier
 
--Stanley Walker, [Image Classifier with Lucid Doodle] (https://candied-primula-8e4.notion.site/Week-2-Teachable-Machine-Lights-01a9abbead1f4c92a91f52f461949971)
+- Stanley Walker [Image Classifier with Lucid Doodle](https://candied-primula-8e4.notion.site/Week-2-Teachable-Machine-Lights-01a9abbead1f4c92a91f52f461949971), Lucid Doodle Image Classifier
 
