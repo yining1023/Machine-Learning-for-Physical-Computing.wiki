@@ -2,6 +2,8 @@
 1. Choose one of the workshops below, after getting the results from the model, add some code to add one output to the project: light up LEDs, or change the web page background.
     * Magic Wand, [Demo video](https://youtu.be/E42RYOEqfyA), [Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/magic_wand). To light up LEDs, go to Arduino file `arduino_output_handler.cpp` to change the code there.
     * Thumb up and down classifier, [[code](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/ThumbupDownLeds), p5 web editor [code](https://editor.p5js.org/yining/sketches/pF2Nwe2Fh), [demo](https://youtu.be/MXyGUNWpw6A)
+    * MicroSpeech / YesNo, [Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/MicroSpeech/YesNo)
+    * MicroSpeech / YesNo with LEDs, [Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/MicroSpeech/YesNo-with-LEDs)
     * Magic Wand with LEDs, [Demo video](https://youtu.be/E42RYOEqfyA), [Guide](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples/magic_wand_led)
 
 2. Document the process of the above exercise with images and a short video.
