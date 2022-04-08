@@ -24,3 +24,5 @@
 - Martha https://marthajanicki.notion.site/Google-Teachable-Machine-Sounds-35ba02a8602c49e49ece484e9a859cf2
 - Sara [Hi & Bye](https://wp.nyu.edu/sararo/2022/04/07/sound-classification/)  
 * Lorena https://loloitp.blogspot.com/2022/03/mlxarduino-class-2-teachable-machine.html
+
+- Keer [Sound Classifer] (https://www.notion.so/Machine-Learning-for-PCom-2794c0f9597a4e71a8fcbaaddce01006) Sneezing or Coughing
