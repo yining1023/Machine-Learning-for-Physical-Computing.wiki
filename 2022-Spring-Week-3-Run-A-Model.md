@@ -21,4 +21,4 @@
 - Nati Tsegaye https://github.com/NatiTsegaye/ML4PC/tree/main/week3
 - Sara [trying out different models](https://wp.nyu.edu/sararo/2022/04/14/run-a-model/)
 - Tash Trebisacci [testing ML gestures + ideation] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning)
-- Stanley Walker [testing ML Yes/No sounds] (https://www.notion.so/Week-2-MicroSpeech-Yes-No-with-LEDs-dcd21616d9d54f0597f634708afaf33b)
+- Stanley Walker, [testing ML Yes/No sounds](https://www.notion.so/Week-2-MicroSpeech-Yes-No-with-LEDs-dcd21616d9d54f0597f634708afaf33b)
