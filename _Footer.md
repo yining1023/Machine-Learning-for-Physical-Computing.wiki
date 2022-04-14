@@ -1,1 +1,1 @@
-Servo blink https://tree-marscapone-1cb.notion.site/ML-for-Physical-Computing-week-2-c79a3b17251a44a393613adb5924aa8c
+Minjun Kim .Servo blink https://tree-marscapone-1cb.notion.site/ML-for-Physical-Computing-week-2-c79a3b17251a44a393613adb5924aa8c
