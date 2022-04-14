@@ -18,3 +18,4 @@
 - Your name, [Project name](Project Link), Project Description
 - Chloe Choi https://www.chloechoi.art/itp/machine-learning-for-physical-computing/#Week3=
 - Martha Janicki https://marthajanicki.notion.site/Running-a-model-4d77c538c6b9495bb3376ea8ddb7c75e 
+- Nati Tsegaye https://github.com/NatiTsegaye/ML4PC/tree/main/week3
