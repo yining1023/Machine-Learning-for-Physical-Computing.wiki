@@ -15,3 +15,4 @@
 * add your question here
 
 # Add your name/link to your assignment below
+Chloe Choi https://www.chloechoi.art/itp/machine-learning-for-physical-computing/#Week3=
