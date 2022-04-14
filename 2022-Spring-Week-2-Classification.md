@@ -26,3 +26,4 @@
 * Lorena https://loloitp.blogspot.com/2022/03/mlxarduino-class-2-teachable-machine.html
 - Chloe [Image Classifier, Open/Close Case] https://www.chloechoi.art/itp/machine-learning-for-physical-computing/#week2
 - Keer [Sound Classifer](https://www.notion.so/Machine-Learning-for-PCom-2794c0f9597a4e71a8fcbaaddce01006) Sneezing or Coughing
+- Minjun Kim [Servo Blink] https://tree-marscapone-1cb.notion.site/ML-for-Physical-Computing-week-2-c79a3b17251a44a393613adb5924aa8c 
