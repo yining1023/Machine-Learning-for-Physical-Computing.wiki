@@ -16,10 +16,10 @@
 - Yves Fogel [Voice Command LEDs] (https://wp.nyu.edu/tischschoolofthearts-yvesfogelblog/teachable-leds/), Voice Control LED strips responding to colors Red, Green and Blue
 - Nati Tsegaye [Pose Classifier with Teachable Machine](https://github.com/NatiTsegaye/ML4PC/tree/main/week2), Mask On/OFF
 - Tatiana Trebisacci [Sound Classifier, Which Color?] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning) Is the LED red or yellow?
-* Qiongting Zhang, "[Sleepiness Alert](https://wp.nyu.edu/tischschoolofthearts-voruin/2022/04/07/week-2-classification/)", use pose detection with Teachable Machine, alert when you feel sleepy at work/study.
+- Qiongting Zhang, "[Sleepiness Alert](https://wp.nyu.edu/tischschoolofthearts-voruin/2022/04/07/week-2-classification/)", use pose detection with Teachable Machine, alert when you feel sleepy at work/study.
 - Martha https://marthajanicki.notion.site/Google-Teachable-Machine-Sounds-35ba02a8602c49e49ece484e9a859cf2
 - Sara [Hi & Bye](https://wp.nyu.edu/sararo/2022/04/07/sound-classification/)  
-* Lorena https://loloitp.blogspot.com/2022/03/mlxarduino-class-2-teachable-machine.html
+- Lorena https://loloitp.blogspot.com/2022/03/mlxarduino-class-2-teachable-machine.html
 - Chloe [Image Classifier, Open/Close Case] https://www.chloechoi.art/itp/machine-learning-for-physical-computing/#week2
 - Keer [Sound Classifer](https://www.notion.so/Machine-Learning-for-PCom-2794c0f9597a4e71a8fcbaaddce01006) Sneezing or Coughing
 - Minjun Kim [Servo Blink] https://tree-marscapone-1cb.notion.site/ML-for-Physical-Computing-week-2-c79a3b17251a44a393613adb5924aa8c 
