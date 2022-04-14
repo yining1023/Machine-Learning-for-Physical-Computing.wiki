@@ -12,13 +12,9 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Mohamed Ihsan [Image Classifer](https://www.notion.so/Week-2-Teachable-Machines-Pokedex-46113e226e48426d9b02749f6767432e), Pokemon Types Image Classifier
-
 - Stanley Walker [Image Classifier with Lucid Doodle](https://candied-primula-8e4.notion.site/Week-2-Teachable-Machine-Lights-01a9abbead1f4c92a91f52f461949971), Lucid Doodle Image Classifier
-
 - Yves Fogel [Voice Command LEDs] (https://wp.nyu.edu/tischschoolofthearts-yvesfogelblog/teachable-leds/), Voice Control LED strips responding to colors Red, Green and Blue
-
 - Nati Tsegaye [Pose Classifier with Teachable Machine](https://github.com/NatiTsegaye/ML4PC/tree/main/week2), Mask On/OFF
-
 - Tatiana Trebisacci [Sound Classifier, Which Color?] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning) Is the LED red or yellow?
 * Qiongting Zhang, "[Sleepiness Alert](https://wp.nyu.edu/tischschoolofthearts-voruin/2022/04/07/week-2-classification/)", use pose detection with Teachable Machine, alert when you feel sleepy at work/study.
 - Martha https://marthajanicki.notion.site/Google-Teachable-Machine-Sounds-35ba02a8602c49e49ece484e9a859cf2
