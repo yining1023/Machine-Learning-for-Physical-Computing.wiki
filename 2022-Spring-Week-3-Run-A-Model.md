@@ -22,3 +22,4 @@
 - Sara [trying out different models](https://wp.nyu.edu/sararo/2022/04/14/run-a-model/)
 - Tash Trebisacci [testing ML gestures + ideation] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning)
 - Stanley Walker, [Exploring ML Yes/No sounds](https://www.notion.so/Week-2-MicroSpeech-Yes-No-with-LEDs-dcd21616d9d54f0597f634708afaf33b)
+- Keer Zhao ThumbsUP/DOWN for adjusting audio volume (https://www.notion.so/Week-3-HW-918387cbfad2470b9c2a31bac17b2071)
