@@ -21,6 +21,6 @@
 - Nati Tsegaye https://github.com/NatiTsegaye/ML4PC/tree/main/week3
 - Sara [trying out different models](https://wp.nyu.edu/sararo/2022/04/14/run-a-model/)
 - Tash Trebisacci [testing ML gestures + ideation] (https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning)
-- Stanley Walker, [Exploring ML Yes/No sounds](https://www.notion.so/Week-2-MicroSpeech-Yes-No-with-LEDs-dcd21616d9d54f0597f634708afaf33b)
+- Stanley Walker, [Exploring ML Yes/No sounds](https://candied-primula-8e4.notion.site/Week-2-MicroSpeech-Yes-No-with-LEDs-dcd21616d9d54f0597f634708afaf33b)
 - Keer Zhao [ThumbsUP/DOWN for adjusting audio volume](https://www.notion.so/Week-3-HW-918387cbfad2470b9c2a31bac17b2071)
 - Mohamed Ihsan [Handpose Emotions](https://www.notion.so/Week-3-Emotions-with-Handpose-a47e8d5eb77541bfbdb4e80db4fda2f5), select your emotions with your finger. Change the coinciding LEDs based on your selection. 
