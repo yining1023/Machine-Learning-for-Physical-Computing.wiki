@@ -1,7 +1,7 @@
 # Final Assignment Proposal
 The final assignment is a 2-week assignment that includes a short project proposal, development, and presentation. The final assignment presentations will be on **week 7(May 5th)**.
 
-The final assignment could be any project that explores how machine learning models can be used in interactive/create projects. It can build off of or is inspired by the concepts we've covered in this class. Feel free to think non-traditionally. You can collaborate with anyone in any class, or make it a part of a larger project integrated with a different class.
+The final assignment could be any project that explores how machine learning models can be used in interactive/creative projects. It can build off of or is inspired by the concepts we've covered in this class. Feel free to think non-traditionally. You can collaborate with anyone in any class, or make it a part of a larger project integrated with a different class.
 
 ## Proposal Guidelines
 
@@ -28,7 +28,7 @@ Document the above elements in a blog post. Add links to your blog post below.
 
 ## Get started:
 You can start your project proposal by thinking about -
-- What kind of input and output are you interested in? [Miro board](https://miro.com/welcomeonboard/uyXlHqtZ5kjw9xmEbamOuRkK9YiYhC4iLzhd4ptIGMCttypj8o4C7SfH5GV1MzUY) from week 3.
+- What kind of input and output are you interested in? [Figjam](https://www.figma.com/file/z8osO6itFfu9jhCNJFkfS4/ML4PC-Input-and-Output?node-id=0%3A1) from week 5.
 - What model do you like the best? any model from Tensorflow(Tensorflow lite), ml5js, Tensorflow.js.
 - Are there some existing, related or similar project: drawings, images, videos, sounds, text
 - Are there some code examples that might be helpful: your own sketches and/or other people's sketches.
