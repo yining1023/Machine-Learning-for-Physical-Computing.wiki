@@ -26,3 +26,4 @@
 - Mohamed Ihsan [Handpose Emotions](https://www.notion.so/Week-3-Emotions-with-Handpose-a47e8d5eb77541bfbdb4e80db4fda2f5), select your emotions with your finger. Change the coinciding LEDs based on your selection. 
 - Minjun Kim https://tree-marscapone-1cb.notion.site/ML-for-Physical-Computing-week-3-3bcfb6e6c9494caabd9c696bd521e003 Thumb bink
 - Yves Fogel [Yes-No Camera privacy] (https://wp.nyu.edu/tischschoolofthearts-yvesfogelblog/yes-no-camera-privacy/)
+- Lorena https://loloitp.blogspot.com/2022/04/mlxarduino-class-3.html
