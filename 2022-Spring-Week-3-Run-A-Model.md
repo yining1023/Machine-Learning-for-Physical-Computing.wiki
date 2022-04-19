@@ -25,3 +25,4 @@
 - Keer Zhao [ThumbsUP/DOWN for adjusting audio volume](https://www.notion.so/Week-3-HW-918387cbfad2470b9c2a31bac17b2071)
 - Mohamed Ihsan [Handpose Emotions](https://www.notion.so/Week-3-Emotions-with-Handpose-a47e8d5eb77541bfbdb4e80db4fda2f5), select your emotions with your finger. Change the coinciding LEDs based on your selection. 
 - Minjun Kim https://tree-marscapone-1cb.notion.site/ML-for-Physical-Computing-week-3-3bcfb6e6c9494caabd9c696bd521e003 Thumb bink
+- Yves Fogel [Yes-No Camera privacy] (https://wp.nyu.edu/tischschoolofthearts-yvesfogelblog/yes-no-camera-privacy/)
