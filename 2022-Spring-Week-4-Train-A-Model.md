@@ -22,5 +22,5 @@
 # Add your name/link to your assignment below
 - Your name, [Project name](Project Link), Project Description
 - Yves Fogel, [Gesture emoji] (https://wp.nyu.edu/tischschoolofthearts-yvesfogelblog/gesture-emoji/), gesture detection using the 🤦‍♂️ and 🤷‍♂️ emojis
-- Lorena (Gesture emoji) https://loloitp.blogspot.com/2022/04/mlxarduino-class-4.html
+- Lorena https://loloitp.blogspot.com/2022/04/mlxarduino-class-4.html
 
