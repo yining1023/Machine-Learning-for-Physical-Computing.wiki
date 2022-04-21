@@ -25,3 +25,4 @@
 - Lorena https://loloitp.blogspot.com/2022/04/mlxarduino-class-4.html
 - Tash Trebisacci: https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning
 - Nati Tsegaye: [hand pose: rock, paper, scissor + emojis](https://github.com/NatiTsegaye/ML4PC/tree/main/week4)
+- Martha Janicki (M, N and O classifier https://marthajanicki.notion.site/Week-4-Training-a-model-7efccf199c5642f6bdbfe7aa0a2ac6e1)
