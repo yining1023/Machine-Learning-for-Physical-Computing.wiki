@@ -24,4 +24,4 @@
 - Yves Fogel, [Gesture emoji] (https://wp.nyu.edu/tischschoolofthearts-yvesfogelblog/gesture-emoji/), gesture detection using the 🤦‍♂️ and 🤷‍♂️ emojis
 - Lorena https://loloitp.blogspot.com/2022/04/mlxarduino-class-4.html
 - Tash Trebisacci: https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning
-
+- Nati Tsegaye: [hand pose: rock, paper, scissor + emojis](https://github.com/NatiTsegaye/ML4PC/tree/main/week4)
