@@ -29,3 +29,4 @@
 - Keer Zhao: Gestures to Emojis [❤️ and 🧚‍♀️ classifier](https://www.notion.so/Week-4-HW-95a8fe244c2b443cbb35d466a54e47a3)
 - Sara: [Gesture emojis (👊 💪)](https://wp.nyu.edu/sararo/2022/04/21/emoji-keyboard-with-tflite-gesture-classification/)
 - Mohamed: [Gestures to Emojis](https://www.notion.so/Week-4-Gestures-48861b077da7400aa770613566bf9411)
+- Qiongting Zhang: [Gestures to emojis](https://positive-insect-081.notion.site/Gestures2Emojis-ff7bef639d0d4b72a09ac92e4edf4e05)(👊💪)
