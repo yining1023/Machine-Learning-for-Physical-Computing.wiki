@@ -28,3 +28,4 @@
 - Martha Janicki (M, N and O classifier https://marthajanicki.notion.site/Week-4-Training-a-model-7efccf199c5642f6bdbfe7aa0a2ac6e1)
 - Keer Zhao: Gestures to Emojis [❤️ and 🧚‍♀️ classifier](https://www.notion.so/Week-4-HW-95a8fe244c2b443cbb35d466a54e47a3)
 - Sara: [Gesture emojis (👊 💪)](https://wp.nyu.edu/sararo/2022/04/21/emoji-keyboard-with-tflite-gesture-classification/)
+- Mohamed: [Gestures to Emojis](https://www.notion.so/Week-4-Gestures-48861b077da7400aa770613566bf9411)
