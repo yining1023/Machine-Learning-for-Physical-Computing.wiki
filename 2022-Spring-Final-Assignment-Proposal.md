@@ -78,3 +78,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Mohamed Ihsan https://www.notion.so/Week-6-Final-Project-Proposal-86a4b44d07c248848d2632ab7524b412
 - Nati Tsegaye https://github.com/NatiTsegaye/ML4PC/tree/main/week5 
 - Stanley: https://candied-primula-8e4.notion.site/ML-Final-Project-Proposal-3d9994f40c164db697d574fa4480022b
+- Keer: https://www.notion.so/Final-Proposal-4854d0c368bb4c42b14a9b3a964d7386
