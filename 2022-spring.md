@@ -2,4 +2,4 @@
 - [Week 3 Run a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2022-Spring-Week-3-Run-A-Model)
 - [Week 4 Train a Model](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2022-Spring-Week-4-Train-A-Model)
 - [Week 5 Final Assignment Proposal](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2022-Spring-Final-Assignment-Proposal)
-- [Final Assignment Presentation
+- [Final Assignment Presentation](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/wiki/2022-Spring-Final-Assignment-Presentaion)
