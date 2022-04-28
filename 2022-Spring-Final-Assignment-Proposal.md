@@ -77,3 +77,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Chloe Choi https://www.chloechoi.art/itp/machine-learning-for-physical-computing/#Week5
 - Mohamed Ihsan https://www.notion.so/Week-6-Final-Project-Proposal-86a4b44d07c248848d2632ab7524b412
 - Nati Tsegaye https://github.com/NatiTsegaye/ML4PC/tree/main/week5 
+- Stanley: https://candied-primula-8e4.notion.site/ML-Final-Project-Proposal-3d9994f40c164db697d574fa4480022b
