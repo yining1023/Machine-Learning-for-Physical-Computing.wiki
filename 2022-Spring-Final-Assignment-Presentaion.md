@@ -1,4 +1,4 @@
-# Final Assignment Proposal
+# Final Assignment Presentaion
 The final assignment is a 2-week assignment that includes a short project proposal, development, and presentation. The final assignment presentations will be on **week 7(May 5th)**.
 
 The final assignment could be any project that explores how machine learning models can be used in interactive/create projects. It can build off of or is inspired by the concepts we've covered in this class. Feel free to think non-traditionally. You can collaborate with anyone in any class, or make it a part of a larger project integrated with a different class.
