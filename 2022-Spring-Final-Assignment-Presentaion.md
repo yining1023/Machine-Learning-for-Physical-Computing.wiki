@@ -14,8 +14,21 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
 - 6:30 Welcome!
+- 
+- 
+- 
+- 
+- 
+- 
 
-### BREAK 7:30 - 7:40
+BREAK 7:30 - 7:40
+
+- 
+- 
+- 
+- 
+- 
+- 
 
 
 
