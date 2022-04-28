@@ -76,3 +76,5 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 Lorena https://loloitp.blogspot.com/2022/04/mlxarduino-final-proposal.html
 
 Chloe Choi https://www.chloechoi.art/itp/machine-learning-for-physical-computing/#Week5
+
+Mohamed Ihsan https://www.notion.so/Week-6-Final-Project-Proposal-86a4b44d07c248848d2632ab7524b412
