@@ -1,74 +1,21 @@
-# Final Assignment Presentaion
-The final assignment is a 2-week assignment that includes a short project proposal, development, and presentation. The final assignment presentations will be on **week 7(May 5th)**.
+# Notes
+The final assignment presentations are on **Thursday, May 5th, from 6:30 - 9:00 pm**. Everyone will have 10 mins(+1 min for transition) to present their projects. Here is a list of things to talk about during the presentation:
 
-The final assignment could be any project that explores how machine learning models can be used in interactive/create projects. It can build off of or is inspired by the concepts we've covered in this class. Feel free to think non-traditionally. You can collaborate with anyone in any class, or make it a part of a larger project integrated with a different class.
+* Your idea, a brief description of your final assignment
+* Context: How will people use/interact with it?
+* Demo or show a video of the results of your project
+* What ML model did you use?
+* What's your design and development process? Anything you learned during the process
+* Next steps: If you had more time to work on this, what would you do next?
 
-## Proposal Guidelines
+Please document your final assignment on your blog or GitHub pages, and add your link below. This is due **May 12th**.
 
-* Project title.
-* One sentence description: Can you summarize your idea in one sentence? Stick to the facts -- what are you planning to make?
-* Project abstract: a short description of your project.
-* Interaction sketch: a sketch of how people will interact with the project
-* Visual reference: Drawings, photos, artworks, texts, or other media that relate to your idea.
-* Code reference: some tutorial guides/code examples that might be helpful when it comes to bringing this project to life
+# Presentation Schedules
+Please add your name/link to your final project below. This is random order, feel free to move your name around.
+- [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
+- 6:30 Welcome!
 
-Document the above elements in a blog post. Add links to your blog post below.
+### BREAK 7:30 - 7:40
 
-### Guidelines for Giving Proposal Feedback
 
-* Is the idea clear? What do you understand / not understand?
-* Is the scope reasonable? Can it be done in such a short period of time?
-* Any suggestions for relevant tutorials, examples, or other resources?
 
-## Some suggestions:
-- Start with a simple idea, do some experiments with it, and then add more features to it. Keeping things simple and small in scope is a plus. If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.
-- If you get stuck on the code or other technical issues, ask for help in advance from residents and teachers.
-- If your project involves training a model, leave some extra time for collecting the data and training.
-- Leave some time for documentation. The live demo doesn't always work, you could record a video and make some screenshots in case the demo breaks at the last minute.
-
-## Get started:
-You can start your project proposal by thinking about -
-- What kind of input and output are you interested in? [Figjam](https://www.figma.com/file/z8osO6itFfu9jhCNJFkfS4/ML4PC-Input-and-Output?node-id=0%3A1) from week 5.
-- What model do you like the best? any model from Tensorflow(Tensorflow lite), ml5js, Tensorflow.js.
-- Are there some existing, related or similar project: drawings, images, videos, sounds, text
-- Are there some code examples that might be helpful: your own sketches and/or other people's sketches.
-- The context of your project? Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
-- Do you have any questions, or need any help? Conceptually and technically.
-
-## Some sample ideas to get you started:
-If you have trouble coming up with ideas, here are some sample ideas to get you started.
-- A smart exercise armband that detects your arm movement
-- A voice-activated lamp
-- A sign-language speaker 
-- A machine that only turns on when you wear a mask/safety glasses
-- A candy sorter
-
-## Inspirations:
-- [Objectifier Spatial Programming](https://experiments.withgoogle.com/ai/objectifier-spatial-programming)
-- [Arduino 101 - Intel Curie Pattern Matching Dress](https://www.hackster.io/kitty-yeung/arduino-101-intel-curie-pattern-matching-dress-9cc783)
-- [Rock-Paper-Scissors Machine](https://www.blog.google/topics/machine-learning/tensorflow-lends-hand-build-rock-paper-scissors-machine/)
-- [DeepSquat with teachable machine pose](https://twitter.com/drewbuttons/status/1184933151170351105)
-- [Embedded Teachable Machine](https://coral.ai/projects/teachable-machine/) Google coral
-- [Teachable Sort](https://coral.ai/projects/teachable-sorter)
-- [Sign langauge with Alex](https://twitter.com/shekitup/status/1017072947624857605?lang=en)
-- [Tiny Sorter](https://experiments.withgoogle.com/tiny-sorter/view)
-- [Google AI experiments](https://experiments.withgoogle.com/collection/ai)
-- [tf.js Gallery](https://github.com/tensorflow/tfjs/blob/master/GALLERY.md)
-- [tf.js Demos](https://www.tensorflow.org/js/demos)
-- [ml5.js Community Projects](https://ml5js.org/community)
-- [Made with Runway](https://runwayml.com/madewith)
-
-## Resources:
-- [Workshops from ml4pc](https://github.com/yining1023/Machine-Learning-for-Physical-Computing/tree/master/Examples)
-- [How-to Get Started with Machine Learning on Arduino](https://medium.com/tensorflow/how-to-get-started-with-machine-learning-on-arduino-7daf95b4157)
-- [TensorFlow Lite for Microcontrollers](https://www.tensorflow.org/lite/microcontrollers/overview)
-- Tiny ml workshop, [gesture to emoji](https://github.com/sandeepmistry/aimldevfest-workshop-2019)
-- Intel-Pattern-Matching-Technology, [Arduino 101 gesture recognition example](https://github.com/intel/Intel-Pattern-Matching-Technology)
-- [Get started with Arduino Nano 33 BLE Sense](https://www.arduino.cc/en/Guide/NANO33BLESense)
-- [Teachable Machine](https://teachablemachine.withgoogle.com/)
-- tflite [examples](https://www.tensorflow.org/lite/examples)
-- ml5.js [examples](https://github.com/ml5js/ml5-examples)
-- tf.js [examples](https://github.com/tensorflow/tfjs-examples)
-- tf.js [models](https://github.com/tensorflow/tfjs-models)
-
-# Add your name/link to your final proposal below
