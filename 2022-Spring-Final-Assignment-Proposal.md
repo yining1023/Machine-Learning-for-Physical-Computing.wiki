@@ -79,3 +79,4 @@ If you have trouble coming up with ideas, here are some sample ideas to get you 
 - Nati Tsegaye https://github.com/NatiTsegaye/ML4PC/tree/main/week5 
 - Stanley: https://candied-primula-8e4.notion.site/ML-Final-Project-Proposal-3d9994f40c164db697d574fa4480022b
 - Keer: https://www.notion.so/Final-Proposal-4854d0c368bb4c42b14a9b3a964d7386
+- Martha: https://drive.google.com/file/d/1kjgkg7GUsGAZWbrpbeVO2BWdLuoh0Qs4/view?usp=sharing && https://www.figma.com/file/JMZdF1BHEnGqPeXclVdEn6/birthday-card-interaction%2Fdata-flow?node-id=0%3A1 
