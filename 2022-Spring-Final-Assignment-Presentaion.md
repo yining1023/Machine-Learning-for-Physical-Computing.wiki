@@ -18,7 +18,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:47 Chloe
 - 7:00 Tash & Yves
 - 7:12 Mohamed
-- 7:24 Martha
+- 7:24 Martha, [Birthday Card Greeting Generator] (https://marthajanicki.notion.site/Birthday-card-final-project-599c2c20520a4f6e9a1871bae8bff2f3)
 - 7:38 Minju
 
 BREAK 7:50 - 7:55
