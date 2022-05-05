@@ -17,7 +17,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 6:35 Sara Ro, [Leprechaun's Treasure Hunt](https://wp.nyu.edu/sararo/2022/05/04/final-project/), Game controller for a Unity game
 - 6:47 Chloe
 - 7:00 Tash & Yves, [Anti-Human Box](https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning)
-- 7:12 Mohamed
+- 7:12 Mohamed, [Moving Ellipse](https://diagnostic-gauge-b82.notion.site/Week-7-Final-Project-c52900f3ab3c4bbf94f3a8794451d77a)
 - 7:24 Martha, [Birthday Card Greeting Generator](https://marthajanicki.notion.site/Birthday-card-final-project-599c2c20520a4f6e9a1871bae8bff2f3) 
 - 7:38 Minjun
 
