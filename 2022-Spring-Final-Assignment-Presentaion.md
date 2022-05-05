@@ -24,7 +24,7 @@ Please add your name/link to your final project below. This is random order, fee
 BREAK 7:50 - 7:55
 - 7:55 Nati, [ASL to text using KNN and Reactjs](https://github.com/NatiTsegaye/ML4PC/tree/main/week6)
 - 8:07 Stanley
-- 8:19 Qiongting
+- 8:19 Qiongting, [handController](https://www.notion.so/Final_handController-265bad9481f444ff9a160923e79c5931)
 - 8:31 Keer
 - 8:43 Lorena
 
