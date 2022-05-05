@@ -31,3 +31,5 @@
 - Mohamed: [Gestures to Emojis](https://www.notion.so/Week-4-Gestures-48861b077da7400aa770613566bf9411)
 - Qiongting Zhang: [Gestures to emojis](https://positive-insect-081.notion.site/Gestures2Emojis-ff7bef639d0d4b72a09ac92e4edf4e05)(👊💪)
 - Stanley: [Light hand tracking KNN Classifier with p5](https://candied-primula-8e4.notion.site/Week-3-Training-4a5d8f0d59aa4e41a7f220847380dbdd)
+-Minjun Kim p5 sketch https://editor.p5js.org/Mkim1001/sketches/6pIrKzQtU
+ 
