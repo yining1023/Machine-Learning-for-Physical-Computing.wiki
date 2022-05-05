@@ -19,7 +19,7 @@ Please add your name/link to your final project below. This is random order, fee
 - 7:00 Tash & Yves, [Anti-Human Box](https://www.tatianatrebisacci.com/blog/pcomp-for-machine-learning)
 - 7:12 Mohamed
 - 7:24 Martha, [Birthday Card Greeting Generator](https://marthajanicki.notion.site/Birthday-card-final-project-599c2c20520a4f6e9a1871bae8bff2f3) 
-- 7:38 Minju
+- 7:38 Minjun
 
 BREAK 7:50 - 7:55
 - 7:55 Nati, [ASL to text using KNN and Reactjs](https://github.com/NatiTsegaye/ML4PC/tree/main/week6)
