@@ -14,21 +14,19 @@ Please document your final assignment on your blog or GitHub pages, and add your
 Please add your name/link to your final project below. This is random order, feel free to move your name around.
 - [Your full name](Your portfolio link/twitter), [Project name](Blog link with images/videos), Project short description
 - 6:30 Welcome!
-- Sara Ro, [Leprechaun's Treasure Hunt](https://wp.nyu.edu/sararo/2022/05/04/final-project/), Game controller for a Unity game
-- 
-- 
-- 
-- 
-- 
+- 6:35 Sara Ro, [Leprechaun's Treasure Hunt](https://wp.nyu.edu/sararo/2022/05/04/final-project/), Game controller for a Unity game
+- 6:47 Chloe
+- 7:00 Tash & Yves
+- 7:12 Mohamed
+- 7:24 Martha
+- 7:38 Minju
 
-BREAK 7:30 - 7:40
-
-- 
-- 
-- 
-- 
-- 
-- 
+BREAK 7:50 - 7:55
+- 7:55 Nati
+- 8:07 Stanley
+- 8:19 Qiongting
+- 8:31 Keer
+- 8:43 Lorena
 
 
 
