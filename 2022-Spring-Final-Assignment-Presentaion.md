@@ -23,7 +23,7 @@ Please add your name/link to your final project below. This is random order, fee
 
 BREAK 7:50 - 7:55
 - 7:55 Nati, [ASL to text using KNN and Reactjs](https://github.com/NatiTsegaye/ML4PC/tree/main/week6)
-- 8:07 Stanley
+- 8:07 Stanley, [Lucid Doodle + Teachable Machine](https://candied-primula-8e4.notion.site/ML-Lucid-Doodle-Final-Project-86c911d6f32f4c2285286b5effe38a66)
 - 8:19 Qiongting, [handController](https://www.notion.so/Final_handController-265bad9481f444ff9a160923e79c5931)
 - 8:31 Keer, [Future DJ 101](https://www.notion.so/Final-Proposal-4854d0c368bb4c42b14a9b3a964d7386)
 - 8:43 Lorena
